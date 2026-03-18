@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build / output
+output/
+
+# Model weights / checkpoints (large files)
+models/**
+!models/README.md
+
+# Data (optional/large)
+data/**
+
+# IDEs
+.vscode/
+.idea/
+
+# Secrets
+.env
+.venv
+
+# Misc
+*.sqlite
+*.db
